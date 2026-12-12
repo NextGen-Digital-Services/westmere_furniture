@@ -1,0 +1,75 @@
+:root {
+  /* Core Palette — Solid Flat Colours Only */
+  --ivory: #F5EFE6;
+  --linen: #EBE2D3;
+  --walnut: #3A2A21;
+  --espresso: #231913;
+  --terracotta: #B4572F;
+  --terracotta-dark: #974623;
+  --olive: #6B6E4B;
+  --brass: #B08D57;
+  --stone: #8A7F72;
+  --parchment: #FAF6F0;
+  --umber: #544136;
+  --danger: #9B3B2B;
+  --ivory-soft: #EFE7DA;
+
+  /* Semantic Public Tokens */
+  --bg-page: var(--ivory);
+  --bg-alt: var(--linen);
+  --bg-surface: var(--parchment);
+  --bg-dark: var(--walnut);
+  --bg-footer: var(--espresso);
+  --text-primary: var(--walnut);
+  --text-muted: var(--stone);
+  --text-inverse: var(--ivory);
+  --border-hairline: rgba(176, 141, 87, 0.35);
+  --border-strong: rgba(58, 42, 33, 0.22);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.72rem, 0.7rem + 0.12vw, 0.78rem);
+  --text-sm: clamp(0.84rem, 0.81rem + 0.16vw, 0.92rem);
+  --text-base: clamp(0.95rem, 0.92rem + 0.2vw, 1.05rem);
+  --text-lg: clamp(1.12rem, 1.05rem + 0.35vw, 1.3rem);
+  --text-xl: clamp(1.4rem, 1.2rem + 0.8vw, 1.85rem);
+  --text-2xl: clamp(1.9rem, 1.45rem + 1.8vw, 3rem);
+  --text-3xl: clamp(2.5rem, 1.8rem + 2.8vw, 4.4rem);
+
+  /* Radii — Square to 4px max */
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+
+  /* Layout & Spacing */
+  --container-max: 1380px;
+  --gutter: clamp(1rem, 3vw, 2.75rem);
+  --section-py: clamp(3.5rem, 6.5vw, 6.5rem);
+  --header-h: 76px;
+}
+
+/* Admin Theme Tokens */
+[data-admin-theme='light'] {
+  --adm-bg: #F5EFE6;
+  --adm-surface: #FAF6F0;
+  --adm-surface-alt: #EBE2D3;
+  --adm-text: #3A2A21;
+  --adm-muted: #766B5F;
+  --adm-border: rgba(58, 42, 33, 0.16);
+  --adm-sidebar: #231913;
+  --adm-sidebar-text: #F5EFE6;
+}
+
+[data-admin-theme='dark'] {
+  --adm-bg: #1B130E;
+  --adm-surface: #231913;
+  --adm-surface-alt: #2C2019;
+  --adm-text: #F5EFE6;
+  --adm-muted: #B8ADA1;
+  --adm-border: rgba(176, 141, 87, 0.24);
+  --adm-sidebar: #140E0A;
+  --adm-sidebar-text: #F5EFE6;
+}
